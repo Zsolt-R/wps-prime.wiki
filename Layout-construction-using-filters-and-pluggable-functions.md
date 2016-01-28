@@ -1,0 +1,105 @@
+WPS Theme default layout is set up in [inc/settings/wps-front-layout-setup.php](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php), and uses a series of pluggable functions. To use your own CSS classes you can override these functions by copying them to the child theme and add your own layout CSS classes.
+
+List of css layout filter functions (pluggable):
+
+    header_layout_left( $classes );
+    header_layout_right( $classes );    
+    theme_main_nav_class( $classes );
+    main_layout( $classes );
+    sidebar_layout( $classes );
+
+The wrapper functions that add html wrapper elements (pluggable):
+
+     page_top();
+     page_end()
+
+
+***
+
+**DEMO** The main layout function that adds custom CSS class to the template has the following structure:
+
+    if ( ! function_exists( 'main_layout' ) ) {
+
+	    /**
+	     * Setting for id="primary"
+	     *
+	     * @param array $classes Storred css classes.
+	     * @return array
+	     */
+	     function main_layout( $classes ) {
+
+		   global $wp_query, $wpdb;
+
+		    // Element to be removed.
+		    $whitelist = array();
+
+		    // Add 'class-name' to the $classes array!
+		    $classes[] = 'layout__item';
+		    $classes[] = 'lap-and-up-7/10';
+		    $classes[] = 'content-area';
+
+		    // Whitelist Elements to be removed upon condition!
+		    if ( is_page_template( 'templates/template-nosidebar.php' ) ) {
+			    $whitelist[] = 'lap-and-up-7/10';
+
+		    }
+		     if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
+
+			    $whitelist[] = 'lap-and-up-7/10';
+			    $whitelist[] = 'layout__item';
+		    }
+
+		    // Remove Classes!
+		    $classes = array_diff( $classes, $whitelist );
+
+		    // Return the $classes array!
+		    return $classes;
+	    }
+    }
+
+    /**
+     * Main Content Area Classes
+     */
+    add_filter( 'main_class', 'main_layout' );
+
+**DEMO**
+Function that add the necessary html and CSS class wrappers to construct the main layout. The current CSS framework INUIT UI layout model: wrapper -> layout -> layout__item. To add the Wrapper and the Layout we use this function to hook the necessary html elements on the top of the main content area, and the page_end() function add the closing div's.
+
+    /**
+     * Page html Wrappers
+     */
+    if ( ! function_exists( 'page_top' ) ) {
+    
+    	/**
+    	 * Add page wrapper html element
+    	 */
+    	function page_top() {
+    
+    		global $wp_query, $wpdb;
+    
+    		// Whitelist Elements to be removed upon condition!
+    		if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
+    			return;
+    		} else {
+    			echo'<div class="wrapper"><div class="layout">';
+    		}
+    	}
+    }
+    
+    if ( ! function_exists( 'page_end' ) ) {
+    
+    	/**
+    	 * Add page wrapper html element
+    	 */
+    	function page_end() {
+    
+    		global $wp_query, $wpdb;
+    
+    		// Whitelist Elements to be removed upon condition!
+    		if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
+    			return;
+    		} else {
+    			echo '</div></div>';
+    		}
+    	}
+    }
