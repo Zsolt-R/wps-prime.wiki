@@ -13,6 +13,7 @@
                       );
 
 ### Remove Google fonts
-   $myfont = WpsGenerateThemeFonts::get_instance();
-   $myfont->remove_font( 'Open Sans' );
-   $myfont->remove_font( 'Merriweather' );
+
+    $myfont = WpsGenerateThemeFonts::get_instance();
+    $myfont->remove_font( 'Open Sans' );
+    $myfont->remove_font( 'Merriweather' );
