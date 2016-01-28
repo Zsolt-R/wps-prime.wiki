@@ -39,6 +39,8 @@ Footer micro copy, [find it here](https://github.com/Zsolt-R/wps-prime/blob/mast
 
 ***
 
+***
+
 **DEMO** The main layout function that adds custom CSS class to the template has the following structure:
 
     if ( ! function_exists( 'main_layout' ) ) {
