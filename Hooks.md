@@ -1,9 +1,7 @@
 ### BODY Hooks
    - body_start
-     ....
    - wp_footer
- *
- *  HEADER Hooks layout
+### HEADER Hooks layout
  *
  *   - theme_header
  *       - layout_header__img
