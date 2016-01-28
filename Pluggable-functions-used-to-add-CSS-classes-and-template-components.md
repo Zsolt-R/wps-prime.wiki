@@ -1,6 +1,6 @@
-WPS Theme default layout is set up in [inc/settings/wps-front-layout-setup.php](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php), and uses a series of pluggable functions. To use your own CSS classes you can override these functions by copying them to the child theme and add your own layout CSS classes.
+WPS Prime theme default CSS layout is set up in [inc/settings/wps-front-layout-setup.php](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php), and uses a series of pluggable filter functions to add layout classes and hook theme components to get a full theme. To use your own CSS classes you can override these functions by copying them to the child theme and add your own layout CSS classes.
 
-List of css layout filter functions (pluggable):
+List of css layout filter functions, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
 
     header_layout_left( $classes );
     header_layout_right( $classes );    
@@ -8,7 +8,7 @@ List of css layout filter functions (pluggable):
     main_layout( $classes );
     sidebar_layout( $classes );
 
-The wrapper functions that add html wrapper elements (pluggable):
+The wrapper functions that add html wrapper elements, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
 
      page_top();
      page_end()
