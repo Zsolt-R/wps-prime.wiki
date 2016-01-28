@@ -1,5 +1,5 @@
 ### HEAD hooks
-   - wp_head
+    - wp_head
 
 ### BODY Hooks    
     - body_start
