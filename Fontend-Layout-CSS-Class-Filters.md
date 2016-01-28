@@ -1,6 +1,6 @@
-    main_nav_class
-    main_class
-    sidebar_class
+    main_nav_class( $class = '' )
+    main_class( $class = '' )
+    sidebar_class( $class = '' )
 
-    header_layout_left_class
-    header_layout_right_class
+    header_layout_left_class( $class = '' )
+    header_layout_right_class( $class = '' )
