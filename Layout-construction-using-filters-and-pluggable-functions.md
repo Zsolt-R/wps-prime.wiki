@@ -13,6 +13,29 @@ The wrapper functions that add html wrapper elements (pluggable):
      page_top();
      page_end()
 
+Main navigation, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/objects/theme-site-nav.php)
+
+    theme_site_navigation();
+
+Page links next/previous, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L9)
+
+    wps_prime_paging_nav( $type = 'link' );
+
+Post pagination, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L47)
+
+     wps_prime_post_nav();
+
+Prints HTML with meta information for the current post-date/time and author, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L73)
+
+    wps_prime_posted_on();
+
+Prints HTML with meta information for the categories, tags and comments, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L111)
+
+    wps_prime_entry_footer();
+
+Footer micro copy, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/layout-elements/theme-footer-parts.php)
+
+    footer_micro();
 
 ***
 
