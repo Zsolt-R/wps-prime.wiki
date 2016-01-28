@@ -1,11 +1,14 @@
+### HEAD hooks
+   - wp_head
+
+### BODY Hooks    
+    - body_start
+
 ### HEADER Hooks layout
     - theme_header
        - layout_header__img
        - layout_header__body
 
-### BODY Hooks
-    - body_start
- 
 ### MAIN CONTENT Hooks layout
      - before_content
      - content_start
