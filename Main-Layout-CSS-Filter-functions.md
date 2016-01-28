@@ -10,8 +10,8 @@ Filter:
 
 Location: [theme-components/layout-elements/theme-header-layout.php](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/layout-elements/theme-header-layout.php) 
 
-    <div '. header_layout_left_class() .'>
-    <div '. header_layout_right_class() .'>
+    echo '<div '. header_layout_left_class() .'>';
+    echo '<div '. header_layout_right_class() .'>';
 
 ### Main Navigation
 
