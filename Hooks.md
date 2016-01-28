@@ -1,11 +1,10 @@
-### BODY Hooks
-    - body_start
-    - wp_footer
-
 ### HEADER Hooks layout
     - theme_header
        - layout_header__img
        - layout_header__body
+
+### BODY Hooks
+    - body_start
  
 ### MAIN CONTENT Hooks layout
      - before_content
@@ -14,5 +13,6 @@
 
 ### FOOTER Hooks layout
  
-     - footer_start
-     - footer_end
+      - footer_start
+      - footer_end
+     - wp_footer
