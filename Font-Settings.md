@@ -1,4 +1,4 @@
-Built in font administration allows you to easily add or remove Google-fonts to/from the theme option panel. WPS Prime will take care of calling the Google-fonts selected and will generate and add the appropriate style to the front end.
+Built in font administration allows you to easily add or remove Google-fonts to/from the theme option panel. WPS Prime will take care of calling the selected Google-fonts and will generate & add the appropriate css style to the front end.
 
 You can add the following code to your functions file. Before you add or remove the fonts you must get an instance of the font list generation class called WpsGenerateThemeFonts::get_instance().
 
