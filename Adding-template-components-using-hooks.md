@@ -34,6 +34,8 @@ DEMO this is how the default theme is built
 
      add_action( 'footer_end','footer_micro', 69 );
 
+Conditionally remove components
+
      add_filter( 'body_start','conditional_remove_site_nav' );
 
      /**
