@@ -2,7 +2,7 @@ WPS Prime hook system is designed in a way that allows constructing a theme like
 
 Later these elements are glued together to form a whole theme, this separation allow to better organize theme components by sorting them in folders named after each element by it's destination/functionality. 
 
-You can have layout elements that are used to create zones in the theme that will hold different theme objects like navigation, logo or any other well defined functional elements called (objects).
+You can have layout components that are used to create zones in the theme that will hold different theme objects like navigation, logo or any other well defined functional elements called (objects).
 
 The default folder structure that holds all the components used to build the theme looks like this:
 
