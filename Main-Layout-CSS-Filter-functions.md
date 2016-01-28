@@ -35,3 +35,7 @@ Location: [page.php](https://github.com/Zsolt-R/wps-prime/blob/master/page.php)
 
 ### Main Sidebar
     sidebar_class( $class = '' )
+
+Location: [sidebar.php](https://github.com/Zsolt-R/wps-prime/blob/ccd58e9d8b167d62b5d893d14939955b7f242899/sidebar.php) 
+
+    <div id="secondary" <?php echo sidebar_class(); ?> data-ui-components="widget-area" role="complementary">
