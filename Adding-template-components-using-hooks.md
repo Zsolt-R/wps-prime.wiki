@@ -1,4 +1,4 @@
-WPS Prime hook system is designed in a way that allows constructing a theme like a LEGO. The base theme is separated in multiple parts/objects and these objects are stored in folders named after the type of each element. 
+WPS Prime hook system is designed in a way that allows constructing a theme like a LEGO game. The base theme is separated in multiple parts/objects and these objects are stored in folders named after the type of elements. 
 
 Later these elements are glued together to form a whole theme, this separation allow to better organize theme components by sorting them in folders named after each element destination. 
 
