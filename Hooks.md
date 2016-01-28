@@ -16,3 +16,5 @@
        - footer_start
        - footer_end
      - wp_footer
+
+![Visual actions/filters reference](http://themes.wpshapers.com/wps-prime/wp-content/uploads/2015/11/wps-prime-theme-actions-hook-reference.jpg)
