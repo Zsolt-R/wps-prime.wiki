@@ -13,6 +13,6 @@
 
 ### FOOTER Hooks layout
  
-      - footer_start
-      - footer_end
+       - footer_start
+       - footer_end
      - wp_footer
