@@ -34,7 +34,7 @@ The file that glues all the pieces together is called [theme-hook-build.php](htt
 
      add_action( 'footer_end','footer_micro', 69 );
 
-Conditionally remove components
+Conditionally disable/emable components
 
      add_filter( 'body_start','conditional_remove_site_nav' );
 
