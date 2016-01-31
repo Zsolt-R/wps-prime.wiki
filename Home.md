@@ -18,8 +18,6 @@ You can download a simple starter child theme [here](https://github.com/Zsolt-R/
 
 ***
 
-**Recommended WordPress plugins:**
+### Recommended WordPress plugins:
 
-PIKLIST - Piklist is the most powerful framework available for WordPress
-piklist.com - [piklist.com](https://piklist.com/)
-Wordpress Repo - [here](https://wordpress.org/plugins/piklist/)
+**PIKLIST** - the most powerful framework available for WordPress - [piklist.com](https://piklist.com/) | [Wordpress Repo](https://wordpress.org/plugins/piklist/)
