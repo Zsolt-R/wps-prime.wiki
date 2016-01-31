@@ -12,6 +12,8 @@ Table of contents:
 - Remove/Unhook template components - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-template-components-(unhook))
 - Child theme functions and file system demo - [link](https://github.com/Zsolt-R/wps-prime/wiki/Demo-child-theme-setup-functions.php)
 
+***
+
 You can download a simple starter child theme [here](https://github.com/Zsolt-R/wps-prime-child)
 
 
