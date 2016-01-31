@@ -1,6 +1,6 @@
 **Disable & Remove google font call and typography style (set from the option panel)**
 
-Don't want to use the custom font functionality? This will disable  the google font call and the generated typography style. They will be removed from the header and you will have a small performance boost.
+Don't want to use the custom font functionality? This will disable  the google font call and the generated typography style. They will never render on the front end.
 
     // Deregister custom theme font.
     function remove_parent_styles(){
