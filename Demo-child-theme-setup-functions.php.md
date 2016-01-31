@@ -1,5 +1,5 @@
 A child theme functions.php might look like the following demo.
-Set WordPress max content width, setup options global and use it easier in the script. The demo functions call functions laid out in the following child theme folder structure:
+Set WordPress max content width, setup options global and use it easier in the script. The functions.php call use the following child theme folder structure:
 - assets
   - img
   - js
