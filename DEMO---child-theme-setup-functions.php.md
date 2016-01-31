@@ -1,3 +1,38 @@
+A child theme functions.php might look like the following demo.
+Set WordPress max content width, setup options global and use it easier in the script. The demo functions call functions laid out in the following child theme folder structure:
+- assets
+  - img
+  - js
+   - min
+     - jquery.fancybox.pack.js
+     - min.theme-scripts.js
+     - slideout.min.js
+   - theme-scripts.js
+  - sass
+- inc
+  - theme-components
+     - child-theme-footer-disclaimer.php
+     - child-theme-main-nav.php
+     - child-theme-mobile-sidenav.php
+  - child-custom-menu-walker.php
+  - child-theme-frontend-classes.php
+  - child-theme-responsive-image.php
+  - child-theme-shortcodes.php
+  - child-theme-widgets.php
+- piklist
+  - parts
+    - meta-boxes
+      - page-title-visibility.php
+    - settings
+      - child_theme_settings.php
+- footer.php
+- functions.php
+- header.php
+- sidebar-footer.php
+- style.css
+***
+
+
     /**
      * Child theme functions
      *
