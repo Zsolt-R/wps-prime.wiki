@@ -22,7 +22,7 @@ The default folder structure that holds all the components used to build the the
 The file that glues all the pieces together is called [theme-hook-build.php](https://github.com/Zsolt-R/wps-prime/blob/master/theme-hook-build.php), and this way we have full control over all the theme elements from one place and we don't need to alter the main theme files. To remove the default theme components just add remove_action or remove_filter and you can create your own build file.
 
 ***
-**DEMO** This is how the default theme is "glued" built from components
+**DEMO** This is how the default theme is built using template components
 
      add_action( 'theme_header', 'layout_header',1 );
 
@@ -34,7 +34,7 @@ The file that glues all the pieces together is called [theme-hook-build.php](htt
 
      add_action( 'footer_end','footer_micro', 69 );
 
-Conditionally disable/emable components
+Conditionally disable/enable components
 
      add_filter( 'body_start','conditional_remove_site_nav' );
 
