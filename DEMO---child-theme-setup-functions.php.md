@@ -30,6 +30,7 @@ Set WordPress max content width, setup options global and use it easier in the s
 - header.php
 - sidebar-footer.php
 - style.css
+
 ***
 
 
