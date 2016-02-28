@@ -90,7 +90,7 @@ Set WordPress max content width, setup options global and use it easier in the s
     add_action( 'wp_enqueue_scripts', 'remove_scripts', 100 );
     
     function remove_styles() {
-        // Deregister Parten theme Style.
+        // Deregister Parent theme Style.
         wp_deregister_style( 'wps_prime-style' );
     }
     
@@ -120,19 +120,13 @@ Set WordPress max content width, setup options global and use it easier in the s
         wp_enqueue_style( 'child-style', get_stylesheet_directory_uri().'/style.css', array(), '1.0.1' );
     }
     
-    function add_child_scripts() {
-    
-        // Slideout mobile navigation.
-        wp_enqueue_script('site_slideout_js', get_stylesheet_directory_uri() . '/assets/js/min/slideout.min.js', array('jquery'), '1.0.0', true );
+    function add_child_scripts() { 
        
         // Site fancybox js.
         wp_enqueue_script('site_fancybox_js', get_stylesheet_directory_uri() . '/assets/js/min/jquery.fancybox.pack.js', array('jquery'), '2.1.5', true );
        
         // Site scripts init.
         wp_enqueue_script( 'theme_scripts', get_stylesheet_directory_uri().'/assets/js/min/min.theme-scripts.js', array('site_slideout_js'), '1.0.1', true );
-    
-         // Load picturefill from parent theme without #deferload - not to be used with W3 Total cache.
-        wp_enqueue_script( 'picturfill_core', get_template_directory_uri().'/assets/js/min/picturefill.min.js', array(), '3.0.1', true );
     
     }
     
