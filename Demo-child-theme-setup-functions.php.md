@@ -50,32 +50,17 @@ Set WordPress max content width, setup options global and use it easier in the s
     /**
      * Child theme setup function
      */
-    function child_theme_setup() {
-    
-      /* Custom Footer disclaimer*/
-      require get_stylesheet_directory() . '/inc/theme-components/child-theme-footer-disclaimer.php';
-    
-      /*	Add Theme Shortcodes */
+    function child_theme_setup() {    
+   
+      /* Add Theme Shortcodes */
       require get_stylesheet_directory() . '/inc/child-theme-shortcodes.php';
       
       /* Child theme frontent class filter functions */
       require get_stylesheet_directory() . '/inc/child-theme-frontend-classes.php';
       
       /* Child theme widgets */
-      require get_stylesheet_directory() . '/inc/child-theme-widgets.php';  
-      
-      /**
-       * Child theme components 
-       */
-      /* Mobile Navigation and toggle button */
-      require get_stylesheet_directory() . '/inc/theme-components/child-theme-mobile-sidenav.php';
-    
-      // add toggle button
-      add_action('layout_header__img','side_nav_toggle_button',0);
-    
-      // Theme NAV. add child theme nav (mobile)
-      add_action('body_start','child_theme_site_sidenav');
-    
+      require get_stylesheet_directory() . '/inc/child-theme-widgets.php';        
+ 
       /**
        *Add  frontend class filters
       */
