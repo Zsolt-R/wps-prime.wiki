@@ -52,9 +52,6 @@ Set WordPress max content width, setup options global and use it easier in the s
      */
     function child_theme_setup() {
     
-      /* Override partent theme main navigation */
-      require get_stylesheet_directory() . '/inc/theme-components/child-theme-main-nav.php';
-    
       /* Custom Footer disclaimer*/
       require get_stylesheet_directory() . '/inc/theme-components/child-theme-footer-disclaimer.php';
     
