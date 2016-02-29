@@ -59,7 +59,7 @@ if ( ! (is_active_sidebar( 'sidebar-footer-1' ) || is_active_sidebar( 'sidebar-f
 ```
 
 ### Dark footer button and links force color change
-Because we have a 2 level css specificity to handle text and link with dark background, the buttons color might inherit the specific bg--dark link color. To tackle this use an extra span wrap with color invert class and this will restore the btn original text color.
+Because we have a 2 level css specificity (.bg--opaq a, .bg--dark a) to handle text and link with dark background, the buttons color might inherit the specific bg--dark link color. To tackle this use an extra span wrap with color invert class and this will restore the btn original text color.
 ```
 [button label='<span class="txt--color-invert">Talk <strong>To Us</strong></span>' link="#"]
 ```
