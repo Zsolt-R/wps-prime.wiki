@@ -21,7 +21,7 @@ function theme_footer_class($classes){
   }
 ```
 
-#### Remove the a widget area from the footer
+#### Remove a widget area from the footer
 ```php
 add_action( 'widgets_init', 'remove_some_widgets', 11 );
 
