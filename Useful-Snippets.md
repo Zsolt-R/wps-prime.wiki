@@ -20,3 +20,14 @@ function theme_footer_class($classes){
     return $classes;
   }
 ```
+
+***Remove the fourth widget area from the footer***
+```php
+add_action( 'widgets_init', 'remove_some_widgets', 11 );
+
+// Remove a Footer Widget Area. 
+function remove_some_widgets(){
+    //  Unregister footer sidebars.
+    unregister_sidebar( 'sidebar-footer-4' );
+}
+```
