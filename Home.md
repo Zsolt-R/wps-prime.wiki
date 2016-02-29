@@ -11,7 +11,7 @@ Table of contents:
 - Add template components using hooks - [link](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
 - Remove/Unhook template components - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-template-components-(unhook))
 - Child theme functions and file system demo - [link](https://github.com/Zsolt-R/wps-prime/wiki/Demo-child-theme-setup-functions.php)
-- **Useful snippets** to speed up development -[link](https://github.com/Zsolt-R/wps-prime/wiki/Useful-Snippets)
+- **Useful snippets** to speed up development - [link](https://github.com/Zsolt-R/wps-prime/wiki/Useful-Snippets)
 
 ***
 
