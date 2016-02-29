@@ -1,4 +1,4 @@
-### Dark Footer
+#### Dark Footer
 Add 'bg--dark p' class to footer colophon. That will apply the dark background and 'p' class is used to create a reasonable space around the widget areas.
  
 ```php
@@ -21,13 +21,13 @@ function theme_footer_class($classes){
   }
 ```
 
-###Remove the fourth widget area from the footer
+#### Remove the a widget area from the footer
 ```php
 add_action( 'widgets_init', 'remove_some_widgets', 11 );
 
-// Remove a Footer Widget Area. 
+// Remove the fourth Footer Widget Area. 
 function remove_some_widgets(){
-    //  Unregister footer sidebars.
+    //  Unregister footer sidebar.
     unregister_sidebar( 'sidebar-footer-4' );
 }
 ```
