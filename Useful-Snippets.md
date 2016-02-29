@@ -31,3 +31,29 @@ function remove_some_widgets(){
     unregister_sidebar( 'sidebar-footer-4' );
 }
 ```
+Now make a copy of the sidebar-footer.php to your child theme and update it to reflect the 3 remaining widget areas.
+
+```php
+<?php
+if ( ! (is_active_sidebar( 'sidebar-footer-1' ) || is_active_sidebar( 'sidebar-footer-2' ) || is_active_sidebar( 'sidebar-footer-3' ) ) ) {
+	return;
+}
+?>
+<div class="layout">
+    <div class="layout__item lap-and-up-1/3">
+        <div class="widget-area" role="complementary">
+			<?php dynamic_sidebar( 'sidebar-footer-1' ); ?>
+        </div>
+    </div>
+    <div class="layout__item lap-and-up-1/3">
+        <div class="widget-area" role="complementary">
+			<?php dynamic_sidebar( 'sidebar-footer-2' ); ?>
+        </div>
+    </div>
+    <div class="layout__item lap-and-up-1/3">
+        <div class="widget-area" role="complementary">
+			<?php dynamic_sidebar( 'sidebar-footer-3' ); ?>
+        </div>
+    </div>
+   </div>
+```
