@@ -3,7 +3,7 @@ Built in font administration allows you to easily add or remove Google-fonts to/
 You can add the following code to your functions file. Before you add or remove the fonts you must get an instance of the font list generation class called WpsGenerateThemeFonts::get_instance().
 
 ### Add Google fonts
-
+```php
     $myfont = WpsGenerateThemeFonts::get_instance();
 
     $myfont->add_font('Open Sans',  // Font Family
@@ -19,10 +19,11 @@ You can add the following code to your functions file. Before you add or remove 
                       'font-weight: 300', // Regular body font width
                       'font-weight: 700'  // Heading font width
                 );
-
+```
 ### Remove Google fonts
-
+```php
     $myfont = WpsGenerateThemeFonts::get_instance();
 
     $myfont->remove_font( 'Open Sans' );
     $myfont->remove_font( 'Merriweather' );
+```
