@@ -33,7 +33,7 @@ Set WordPress max content width, setup options global and use it easier in the s
 
 ***
 
-
+```php
     /**
      * Child theme functions
      *
@@ -136,3 +136,4 @@ Set WordPress max content width, setup options global and use it easier in the s
      global $theme_options;
      echo '<div class="wrapper"><div class="layout"><div class="layout__item">'.do_shortcode($theme_options['global_content_end_area']).'</div></div></div>';
     }
+```
