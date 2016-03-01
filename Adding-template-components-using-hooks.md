@@ -23,7 +23,7 @@ The file that glues all the pieces together is called [theme-hook-build.php](htt
 
 ***
 **DEMO** This is how the default theme is built using template components
-
+```php
      add_action( 'theme_header', 'layout_header',1 );
 
      add_action( 'layout_header__img', 'theme_site_logo',10 );
@@ -33,9 +33,9 @@ The file that glues all the pieces together is called [theme-hook-build.php](htt
      add_filter( 'body_start','conditional_remove_site_nav' );
 
      add_action( 'footer_end','footer_micro', 69 );
-
+```
 Conditionally disable/enable components
-
+```php
      add_filter( 'body_start','conditional_remove_site_nav' );
 
      /**
@@ -60,3 +60,4 @@ Conditionally disable/enable components
      		}
      	}
      }
+```
