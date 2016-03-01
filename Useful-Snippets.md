@@ -86,7 +86,7 @@ function theme_header_layout_left( $classes ){
 		// Element to be removed.
 		$whitelist = array();
 
-		$whitelist[] = 'lap-and-up-1/10'; 
+		$whitelist[] = 'lap-and-up-2/10'; 
 		$classes[] = 'lap-and-up-3/10';
 
 		// Remove Classes!
