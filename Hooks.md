@@ -5,9 +5,11 @@
     - body_start
 
 ### HEADER Hooks layout
+    - before_header
     - theme_header
        - layout_header__img
        - layout_header__body
+    - fafter_header
 
 ### MAIN CONTENT Hooks layout
      - before_content
