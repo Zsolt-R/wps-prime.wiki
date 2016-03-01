@@ -9,7 +9,7 @@
     - theme_header
        - layout_header__img
        - layout_header__body
-    - fafter_header
+    - after_header
 
 ### MAIN CONTENT Hooks layout
      - before_content
