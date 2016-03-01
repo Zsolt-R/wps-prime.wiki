@@ -57,7 +57,63 @@ if ( ! (is_active_sidebar( 'sidebar-footer-1' ) || is_active_sidebar( 'sidebar-f
     </div>
    </div>
 ```
+### Change the header layout (left and right) default proportions
+```php
+add_action( 'after_setup_theme', 'child_theme_setup', 11);
 
+/**
+ * Child theme setup function
+ */
+function child_theme_setup() {
+
+
+  /* Layout header left */
+  add_filter( 'header_layout_left_class', 'theme_header_layout_left' );
+
+  /* Layout header right */
+  add_filter( 'header_layout_right_class', 'theme_header_layout_right' );
+}
+```
+
+```php
+/**
+ *
+ * @param array $classes Holds all the main navigation classes in an array.
+*/
+function theme_header_layout_left( $classes ){
+
+		// Element to be removed.
+		$whitelist = array();
+
+		$whitelist[] = 'lap-and-up-1/10'; 
+		$classes[] = 'lap-and-up-3/10';
+
+		// Remove Classes!
+		$classes = array_diff( $classes, $whitelist );
+
+		// Return the $classes array!
+		return $classes;
+}
+
+/**
+ *
+ * @param array $classes Holds all the main navigation classes in an array.
+*/
+function theme_header_layout_right( $classes ){
+
+		// Element to be removed.
+		$whitelist = array();
+
+		$whitelist[] = 'lap-and-up-8/10'; 
+		$classes[] = 'lap-and-up-7/10';
+
+		// Remove Classes!
+		$classes = array_diff( $classes, $whitelist );
+
+		// Return the $classes array!
+		return $classes;
+}
+```
 ### Dark footer button and links force color change
 Because we have a 2 level css specificity (.bg--opaq a, .bg--dark a) to handle text and link with dark background, the buttons color might inherit the specific bg--dark link color. To tackle this use an extra span wrap with color invert class and this will restore the btn original text color.
 ```
