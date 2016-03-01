@@ -59,6 +59,8 @@ if ( ! (is_active_sidebar( 'sidebar-footer-1' ) || is_active_sidebar( 'sidebar-f
 ```
 ### Change the header layout (left and right) default proportions
 ```php
+this goes to functions.php
+
 add_action( 'after_setup_theme', 'child_theme_setup', 11);
 
 /**
@@ -76,6 +78,7 @@ function child_theme_setup() {
 ```
 
 ```php
+this goes to inc/settings/child-front-layout-setup.php
 /**
  *
  * @param array $classes Holds all the main navigation classes in an array.
