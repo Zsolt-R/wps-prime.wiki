@@ -18,7 +18,3 @@ Table of contents:
 You can download a simple starter child theme [here](https://github.com/Zsolt-R/wps-prime-child)
 
 ***
-
-### Recommended WordPress plugins:
-
-**PIKLIST** - the most powerful framework available for WordPress - [piklist.com](https://piklist.com/) | [Wordpress Repo](https://wordpress.org/plugins/piklist/)
