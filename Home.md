@@ -15,6 +15,6 @@ Table of contents:
 
 ***
 
-You can download a simple starter child theme [here](http://wps-prime.pw/download/) or visit the [lates build on github]https://github.com/Zsolt-R/wps-prime-child
+You can download a simple starter child theme [here](http://wps-prime.pw/download/) or visit the [lates build on github](https://github.com/Zsolt-R/wps-prime-child)
 
 ***
