@@ -1,6 +1,15 @@
-WPS prime theme is built using a hooking system that "glues" all the components together. You can find the [hook-build here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-hook-build.php).
+WPS prime theme is built using a hooking system that "glues" all the components together. 
 
-To remove the default elements, you can simply unhook them from the predefined locations. Rather than alter default theme files/templates we can simply hook and unhook components and doing so we keep all the layout settings in one place.
+Location: [wps-prime/template-components/theme-front-setup/theme-hook-components.php](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-hook-components.php)
+
+
+***
+
+
+To remove the default elements, you can simply unhook them from the predefined locations. Rather than alter the master theme files/templates we can simply hook or unhook components and doing so we keep all the layout settings in one place.
+
+You can use this function directly in your functions.php file.
+
 
 **Remove all the default components** 
 
