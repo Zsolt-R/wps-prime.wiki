@@ -32,13 +32,17 @@ location: header.php
      - content_start     (main content start - immediately after #content) location: header.php
      - content_end       (main content end - inside /#content) location: footer.php     
 
-### INTERMEDIATE Hooks after content before footer
-    - after_content     (main content end - inside /#content) location: footer.php
 
-### FOOTER Hooks layout
- 
-       - before_footer
-       - after_footer
-     - wp_footer          (default WP hook mainly for scripts & styles)
+### INTERMEDIATE Hooks after content before footer
+location: footer.php
+
+    - after_content      (between content and footer - immediately after /#content) 
+    - before_footer      (between content and footer - just before /#colophon)
+
+### FOOTER Hooks layout   
+location: footer.php     
+
+     - after_footer      (after footer - immediately after /#colophon)
+     - wp_footer         (default WP hook mainly for scripts & styles that live at the end of the page just before the closing </body> tag)
 
 [Visual actions/filters reference](http://themes.wpshapers.com/wps-prime/wp-content/uploads/2015/11/wps-prime-theme-actions-hook-reference.jpg)
