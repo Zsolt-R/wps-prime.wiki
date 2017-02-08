@@ -18,11 +18,11 @@ Filter: **body_class**
 
 Location: [wps-prime/header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
 
-`<header id="masthead"<?php echo site_header_class(); ?> role="banner">`
+`<header id="masthead"<?php echo wps_site_header_class(); ?> role="banner">`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L28)
 
-Filter: **site_header_class**            
+Filter: **wps_site_header_class**            
 
 ***
 
@@ -31,17 +31,17 @@ The header is split in 2, the left side is the area where we hook the main logo,
 
 Location: [wps-prime/template-components/theme-header-layout.php](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php)
 
-`<div'. header_layout_left_class() .'>` 
+`<div'. wps_header_layout_left_class() .'>` 
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L21) 
 
-Filter:  **header_layout_left_class** 
+Filter:  **wps_header_layout_left_class** 
 
-`<div'. header_layout_right_class() .'>`
+`<div'. wps_header_layout_right_class() .'>`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L28) 
 
-Filter: **header_layout_right_class** 
+Filter: **wps_header_layout_right_class** 
 
 
 ***
@@ -50,11 +50,11 @@ Filter: **header_layout_right_class**
 
 Location: [wps-prime/template-components/components/theme-site-nav.php](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php)
 
-`<nav id="site-nav"'. main_nav_class() .' role="navigation" data-ui-component="site-main-nav">`
+`<nav id="site-nav"'. wps_site_nav_class() .' role="navigation" data-ui-component="site-main-nav">`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php#L17) 
 
-Filter: **main_nav_class**
+Filter: **wps_site_nav_class**
   
 
 ***
@@ -63,11 +63,11 @@ Filter: **main_nav_class**
 
 Location: [wps-prime/template-components/components/theme-site-nav.php](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php)
 
-`<nav id="site-mobile-nav"'. main_mobile_nav_class() .' role="navigation-mobile" data-ui-component="site-main-nav-mobile">` 
+`<nav id="site-mobile-nav"'. wps_site_mobile_nav_class() .' role="navigation-mobile" data-ui-component="site-main-nav-mobile">` 
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php#L32) 
 
-Filter: **main_mobile_nav_class** 
+Filter: **wps_site_mobile_nav_class** 
 
 ***
 
@@ -75,11 +75,11 @@ Filter: **main_mobile_nav_class**
 
 Location: [wps-prime/header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
 
-`<div id="content"<?php echo site_content_class(); ?>>`
+`<div id="content"<?php echo wps_site_content_class(); ?>>`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L35) 
 
-Filter: **site_content_class**
+Filter: **wps_site_content_class**
 
 ***
 
@@ -104,11 +104,11 @@ Location*:
 
 *on custom child themes this filter might pop up in other template files too, make a global folder search to identify all the locations where this filter is used.
 
-`<div id="primary" <?php echo main_class(); ?>>`
+`<div id="primary" <?php echo wps_main_content_class(); ?>>`
 
 [direct-link on index.php](https://github.com/Zsolt-R/wps-prime/blob/master/index.php#L17) 
 
-Filter: **main_class**
+Filter: **wps_main_content_class**
 
 ***
 
@@ -117,11 +117,11 @@ Filter: **main_class**
 
 Location: [wps-prime/sidebar.php](https://github.com/Zsolt-R/wps-prime/blob/master/sidebar.php)
 
-`<aside id="secondary" <?php echo sidebar_class(); ?> role="complementary">`
+`<aside id="secondary" <?php echo wps_main_sidebar_class(); ?> role="complementary">`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/sidebar.php#L15) 
 
-Filter: **sidebar_class**
+Filter: **wps_main_sidebar_class**
 
 ***
 
@@ -129,10 +129,10 @@ Filter: **sidebar_class**
 
 Location: [wps-prime/sidebar.php](https://github.com/Zsolt-R/wps-prime/blob/master/sidebar.php)
 
-`<aside id="secondary" <?php echo sidebar_class(); ?> role="complementary">`
+`<aside id="secondary" <?php echo wps_site_footer_class(); ?> role="complementary">`
 
 [direct-link](https://github.com/Zsolt-R/wps-prime/blob/master/sidebar.php#L15) 
 
-Filter: **site_footer_class**
+Filter: **wps_site_footer_class**
 
 ***
