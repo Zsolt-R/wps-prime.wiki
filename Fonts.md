@@ -4,16 +4,16 @@ You can add the following code to your functions file. Before you add or remove 
 
 ### Add Google fonts
 ```php
-    $myfont = WpsGenerateThemeFonts::get_instance();
+    $wpsMyFont =  wps_fonts_setup();
 
-    $myfont->add_font('Open Sans',  // Font Family
+    $wpsMyFont->add_font('Open Sans',  // Font Family
                       'sans-serif', // Typeface
                       'http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,800', // Google font link
                       'font-weight: 300', // Regular body font width
                       'font-weight: 600'  // Heading font width
                       );
 
-    $myfont->add_font('Merriweather',  // Font Family
+    $wpsMyFont->add_font('Merriweather',  // Font Family
 	                    'serif',         // Typeface
 	                    'http://fonts.googleapis.com/css?family=Merriweather:300,400,700,900', // Google font link
                       'font-weight: 300', // Regular body font width
@@ -22,8 +22,8 @@ You can add the following code to your functions file. Before you add or remove 
 ```
 ### Remove Google fonts
 ```php
-    $myfont = WpsGenerateThemeFonts::get_instance();
+    $wpsMyFont =  wps_fonts_setup();
 
-    $myfont->remove_font( 'Open Sans' );
-    $myfont->remove_font( 'Merriweather' );
+    $wpsMyFont->remove_font( 'Open Sans' );
+    $wpsMyFont->remove_font( 'Merriweather' );
 ```
