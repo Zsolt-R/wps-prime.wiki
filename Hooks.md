@@ -5,7 +5,7 @@ location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.p
 
 
 ### BODY Hooks 
-location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
+location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L23)
 
     - body_start         (hook immediately after the opening body tag <body>)
 
@@ -29,8 +29,11 @@ location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.p
 
 
 ### MAIN CONTENT Hooks layout
-     - content_start     (main content start - immediately after #content) location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
-     - content_end       (main content end - inside /#content) location: [footer.php](https://github.com/Zsolt-R/wps-prime/blob/master/footer.php)  
+     - content_start     (main content start - immediately after #content) 
+location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
+
+     - content_end       (main content end - inside /#content) 
+location: [footer.php](https://github.com/Zsolt-R/wps-prime/blob/master/footer.php)  
 
 
 ### INTERMEDIATE Hooks after content before footer
