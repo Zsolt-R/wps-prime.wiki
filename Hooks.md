@@ -1,5 +1,5 @@
 ### HEAD hooks 
-location: [header.php](wps-prime/header.php)
+location: [header.php](https://github.com/Zsolt-R/wps-prime/blob/master/header.php)
 
     - wp_head            (default WP hook mainly for scripts & styles)
 
