@@ -1,26 +1,38 @@
 WPS Prime layout css classes are added using predefined filter functions embedded in key locations:
 
+***
 
 ###Body Class
-**body_class**          (add body CSS class) [link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L22) 
 `<body <?php body_class(); ?>>`
 
+**body_class**          (add body CSS class) [link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L22) 
+
+
+***
+
 ###Header Class
-**site_header_class**          (add main theme header CSS class) [link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L28) 
+
 `<header id="masthead"<?php echo site_header_class(); ?> role="banner">`
 
+**site_header_class**          (add main theme header CSS class) [link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L28) 
+
+***
 
 ###Header left and right area
 The header is split in 2, the left side is the area where we hook the main logo, the right side is used to add main navigation
 
+`<div'. header_layout_left_class() .'>` 
 
-    header_layout_left_class
-    header_layout_right_class
+`<div'. header_layout_right_class() .'>`
 
-Location: [theme-components/layout-elements/theme-header-layout.php](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/layout-elements/theme-header-layout.php) 
 
-    echo '<div '. header_layout_left_class() .'>';
-    echo '<div '. header_layout_right_class() .'>';
+**header_layout_left_class [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L21) 
+**header_layout_right_class [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L28) 
+
+Location: 
+
+
+***
 
 ### Main Navigation
 
