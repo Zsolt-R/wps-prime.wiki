@@ -3,10 +3,12 @@ WPS Prime layout css classes are added using predefined filter functions embedde
 ###Header left and right area
 The header is split in 2, the left side is the area where we hook the main logo, the right side is used to add main navigation
 
-Filter:
+**site_header_class**          (add main theme header CSS class) [link](https://github.com/Zsolt-R/wps-prime/blob/master/header.php#L28) 
 
-    header_layout_left_class( $class = '' )
-    header_layout_right_class( $class = '' )
+`<header id="masthead"<?php echo site_header_class(); ?> role="banner">`
+
+    header_layout_left_class
+    header_layout_right_class
 
 Location: [theme-components/layout-elements/theme-header-layout.php](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/layout-elements/theme-header-layout.php) 
 
