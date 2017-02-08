@@ -23,10 +23,11 @@ The header is split in 2, the left side is the area where we hook the main logo,
 
 `<div'. header_layout_left_class() .'>` 
 
+**header_layout_left_class** [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L21) 
+
+
 `<div'. header_layout_right_class() .'>`
 
-
-**header_layout_left_class** [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L21) 
 **header_layout_right_class** [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php#L28) 
 
 Location: 
