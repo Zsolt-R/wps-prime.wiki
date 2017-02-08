@@ -1,5 +1,5 @@
 ## Welcome to WPS Prime
-WPS Prime is a WordPress starter theme destined to aid custom child-theme development and promote junk free front end architecture. Never modify the master theme, start a project using a child theme. Theme demo [here](http://wps-prime.pw/download/)
+WPS Prime is a WordPress starter theme destined to aid custom child-theme development and promote junk free front end architecture. Never modify the master theme, start a project using a child theme. Theme demo [here](http://wps-prime.pw/)
 
 Table of contents: 
 
@@ -15,6 +15,6 @@ Table of contents:
 
 ***
 
-You can download a simple starter child theme [here](https://github.com/Zsolt-R/wps-prime-child)
+You can download a simple starter child theme [here](http://wps-prime.pw/download/) or visit the [lates build on github]https://github.com/Zsolt-R/wps-prime-child
 
 ***
