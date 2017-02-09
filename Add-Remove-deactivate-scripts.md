@@ -12,6 +12,7 @@
     }
 ```
 
+###Add parent scripts
 ```php
     /***************************************
         #ADD CHILD THEME SCRIPTS
