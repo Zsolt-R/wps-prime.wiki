@@ -1,4 +1,5 @@
 ###Hooks and template components
+[Hooks information](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
 [Adding template components using hooks](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
 
 ###Typography
