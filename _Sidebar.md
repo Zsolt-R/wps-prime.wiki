@@ -14,8 +14,8 @@
 
 
 ###Pluggable Functions
-- [Pluggable functions that build the template components](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-that-build-the-template-components)
-- [Pluggable functions used to add CSS class markup on front-end architecture](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-used-to-add-CSS-class-markup-on-front-end-architecture)
+- [Pluggable template components functions](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-template-components-functions)
+- [Pluggable CSS class markup functions (used on front end architecture)](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-CSS-class-markup-functions-used-on-front-end-architecture)
 
 
 ###Sripts and styles
