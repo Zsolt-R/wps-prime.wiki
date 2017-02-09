@@ -1,5 +1,7 @@
 ###Remove parent scripts
 
+_you can place this directly into child theme's functions.php_
+
 ```php
     /***************************************
         # REMOVE PARENT SCRIPTS
@@ -13,6 +15,9 @@
 ```
 
 ###Add parent scripts
+
+_you can place this directly into child theme's functions.php_
+
 ```php
     /***************************************
         #ADD CHILD THEME SCRIPTS
