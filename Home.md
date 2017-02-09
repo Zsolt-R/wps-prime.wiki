@@ -3,9 +3,11 @@ WPS Prime is a WordPress starter theme destined to aid custom child-theme develo
 
 Table of contents: 
 
-- Theme Hooks info - [link](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
-- Layout CSS filter functions info - [link](https://github.com/Zsolt-R/wps-prime/wiki/Layout-CSS-Filter-functions)
-- Pluggable functions info - [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-used-to-add-CSS-classes-and-template-components)
+- Theme Hooks - [link](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
+- Hook template components - [link](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
+- Layout CSS filter functions - [link](https://github.com/Zsolt-R/wps-prime/wiki/Layout-CSS-Filter-functions)
+- Pluggable template components functions - [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-template-components-functions)
+- Pluggable CSS class markup functions (used on front end architecture) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-CSS-class-markup-functions-used-on-front-end-architecture)
 - Add/Remove theme fonts to option list (google fonts) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
 - Remove deactivate parent styles and scripts - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
 - Add template components using hooks - [link](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
