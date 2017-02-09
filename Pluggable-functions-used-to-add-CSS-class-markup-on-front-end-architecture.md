@@ -37,17 +37,17 @@ _values might change based on custom child themes_
 
     wps_header_layout_right();
 
-Add CSS class to site main navigation (id="site-nav") `.site-nav`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
+Add CSS class to site main navigation (id="site-nav") `.site-nav` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
 
     wps_theme_main_nav_class();
 
 
-Add CSS class to site main navigation (id="site-nav") `.site-nav`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
+Add CSS class to site main navigation (id="site-nav") `.site-nav` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
 
     wps_theme_main_nav_class();
 
 
-Add CSS class to site main mobile navigation (id="site-mobile-nav") `.site-nav-mobile`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L266)
+Add CSS class to site main mobile navigation (id="site-mobile-nav") `.site-nav-mobile` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L266)
    
     wps_theme_main_mobile_nav_class();
 
