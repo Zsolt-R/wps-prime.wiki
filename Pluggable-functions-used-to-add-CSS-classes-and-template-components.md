@@ -1,130 +1,136 @@
-WPS Prime theme default CSS layout is set up in [inc/settings/wps-front-layout-setup.php](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php), and uses a series of pluggable filter functions to add layout classes and hook theme components to get a full theme. To use your own CSS classes you can override these functions by copying them to the child theme and add your own layout CSS classes.
+###Theme Components
 
-List of css layout filter functions, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
+WPS Prime theme components are hooked into place in theme-hook-components.php, these components live in pluggable functions that can be overridden from child themes. 
 
-    header_layout_left( $classes );
-    header_layout_right( $classes );    
-    theme_main_nav_class( $classes );
-    main_layout( $classes );
-    sidebar_layout( $classes );
+[wps-prime/template-components/theme-front-setup/theme-hook-components.php](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-hook-components.php)
+
+
+
+###Theme CSS class settings functions
+
+Main layout CSS classes are added to the theme theme using the functions in wps-front-layout-setup.php file and these can be overridden from child theme. [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
+
+***
+
+### Add site layout CSS classes
+    wps_site_main_header($classes)
+    wps_header_layout_left($classes)
+    wps_header_layout_right($classes)
+    wps_main_layout($classes)
+    wps_sidebar_layout($classes)
+    wps_site_content_layout($classes)
+    wps_site_footer_layout($classes)
+    wps_theme_main_nav_class($classes)
+    wps_theme_main_mobile_nav_class($classes)
+
+***
+
+#### Add site main content structural html wrappes
+
+_these wrap the site main content and main sidebar_
+ 
+    wps_page_top                        (add <div class="o-wrapper"><div class="grid-1"> after <div id="content" ...>)
+    wps_page_end                        (add </div><!-- /o-wrapper --></div><!-- /grid-1--> before </div><!-- /#content -->)
+
+***
+
+### Adjust site structural spacing
+    wps_theme_page_margin_setup          (reset padding vertical added  to <div id="content" class="site-content">)
+    wps_theme_page_spacing_body_classes  (add #content padding reset info classes to <body>)
+
+*** 
+
+### Pluggable function list
 
 The wrapper functions that add html wrapper elements, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
 
      page_top();
-     page_end()
+     page_end();
 
-Main navigation, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/objects/theme-site-nav.php)
+Header layout [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-header-layout.php)
 
-    theme_site_navigation();
+     wps_layout_header();
 
-Page links next/previous, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L9)
 
-    wps_prime_paging_nav( $type = 'link' );
+Site logo [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-logo.php)
 
-Post pagination, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L47)
+    wps_theme_site_logo();
+
+
+Main navigation [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php#L10)
+
+     wps_main_site_nav();
+
+Main mobile navigation [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php#L25)
+
+     wps_main_site_nav_mobile();
+
+Main mobile navigation toggle button [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-site-nav.php#L40)
+
+     wps_main_site_mobile_nav_toggler();
+
+Paging navigation links next/previous, [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-template-tags.php#L10)
+
+     wps_prime_paging_nav( $type = 'link' );
+
+
+Post pagination, [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-template-tags.php#L48)
 
      wps_prime_post_nav();
 
-Prints HTML with meta information for the current post-date/time and author, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L73)
 
-    wps_prime_posted_on();
+Prints HTML with meta information for the current post-date/time and author, [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-template-tags.php#L74)
 
-Prints HTML with meta information for the categories, tags and comments, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/default/wps-front-template-tags.php#L111)
+     wps_prime_posted_on();
+
+
+Prints HTML with meta information for the categories, tags and comments, [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-template-tags.php#L118)
 
     wps_prime_entry_footer();
 
-Footer micro copy, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/theme-components/layout-elements/theme-footer-parts.php)
 
-    footer_micro();
+Page pre content area [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-page-pre-content.php)
+
+    wps_theme_page_pre_content();
+
+
+Footer micro copy, [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/components/theme-footer-site-microcopy.php)
+
+     wps_footer_micro();
+
 
 ***
 
-***
+###Pluggable CSS filter functions
+_These functions add the classes needed to adjust the front end architecture_
 
-**DEMO** The main layout function that adds custom CSS class to the template has the following structure:
+Add CSS class to site header `.site-header` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L15)
 
-    if ( ! function_exists( 'main_layout' ) ) {
+    wps_site_main_header();
 
-	    /**
-	     * Setting for id="primary"
-	     *
-	     * @param array $classes Storred css classes.
-	     * @return array
-	     */
-	     function main_layout( $classes ) {
+Add CSS class to site header left area `.col ._palm-8 ._lap-and-up-3` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L35) *values might change based on custom child themes
 
-		   global $wp_query, $wpdb;
+    wps_header_layout_left();
 
-		    // Element to be removed.
-		    $whitelist = array();
 
-		    // Add 'class-name' to the $classes array!
-		    $classes[] = 'layout__item';
-		    $classes[] = 'lap-and-up-7/10';
-		    $classes[] = 'content-area';
+Add CSS class to site header right area `.col ._palm-4 ._lap-and-up-9` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L55) *values might change based on custom child themes
 
-		    // Whitelist Elements to be removed upon condition!
-		    if ( is_page_template( 'templates/template-nosidebar.php' ) ) {
-			    $whitelist[] = 'lap-and-up-7/10';
+    wps_header_layout_right();
 
-		    }
-		     if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
+Add CSS class to site content area (id="content") `.site-content`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L148)
+   
+    wps_site_content_layout();
 
-			    $whitelist[] = 'lap-and-up-7/10';
-			    $whitelist[] = 'layout__item';
-		    }
 
-		    // Remove Classes!
-		    $classes = array_diff( $classes, $whitelist );
+Add CSS class to page main content area (id="primary") `.col ._lap-and-up-9 .content-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L79) *values might change based on custom child themes
 
-		    // Return the $classes array!
-		    return $classes;
-	    }
-    }
+    wps_main_layout();
 
-    /**
-     * Main Content Area Classes
-     */
-    add_filter( 'main_class', 'main_layout' );
+Add CSS class to page sidebar area (id="secondary") `.col ._lap-and-up-3 .widget-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L123) *values might change based on custom child themes
 
-**DEMO**
-Function that add the necessary html and CSS class wrappers to construct the main layout. The current CSS framework INUIT UI layout model: wrapper -> layout -> layout__item. To add the Wrapper and the Layout we use this function to hook the necessary html elements on the top of the main content area, and the page_end() function add the closing div's.
+    wps_sidebar_layout();
 
-    /**
-     * Page html Wrappers
-     */
-    if ( ! function_exists( 'page_top' ) ) {
-    
-    	/**
-    	 * Add page wrapper html element
-    	 */
-    	function page_top() {
-    
-    		global $wp_query, $wpdb;
-    
-    		// Whitelist Elements to be removed upon condition!
-    		if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
-    			return;
-    		} else {
-    			echo'<div class="wrapper"><div class="layout">';
-    		}
-    	}
-    }
-    
-    if ( ! function_exists( 'page_end' ) ) {
-    
-    	/**
-    	 * Add page wrapper html element
-    	 */
-    	function page_end() {
-    
-    		global $wp_query, $wpdb;
-    
-    		// Whitelist Elements to be removed upon condition!
-    		if ( is_page_template( 'templates/template-fullwidth.php' ) ) {
-    			return;
-    		} else {
-    			echo '</div></div>';
-    		}
-    	}
-    }
+Add CSS class to site footer area (id="colophon") `.site-footer` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L172) 
+
+    wps_site_footer_layout();
+
