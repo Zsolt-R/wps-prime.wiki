@@ -7,7 +7,7 @@
 
 
 ###Typography
-- [Fonts add/remove](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
+- [Fonts add,remove](https://github.com/Zsolt-R/wps-prime/wiki/Fonts-(add,-remove))
 
 
 ###Pluggable Functions
