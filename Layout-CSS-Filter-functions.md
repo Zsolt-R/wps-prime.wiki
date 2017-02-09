@@ -1,6 +1,6 @@
 WPS Prime layout css classes are added using predefined filter functions embedded in key locations:
 
-[see usage](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-CSS-class-markup-functions-used-on-front-end-architecture)
+_see how are the CSS classes are applied [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-CSS-class-markup-functions-used-on-front-end-architecture)
 
 ***
 
