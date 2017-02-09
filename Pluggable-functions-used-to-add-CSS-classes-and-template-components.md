@@ -29,8 +29,8 @@ Main layout CSS classes are added to the theme theme using the functions in wps-
 
 _these wrap the site main content and main sidebar_
  
-    wps_page_top                        (add <div class="o-wrapper"><div class="grid-1"> after <div id="content" ...>)
-    wps_page_end                        (add </div><!-- /o-wrapper --></div><!-- /grid-1--> before </div><!-- /#content -->)
+    wps_page_top  (add <div class="o-wrapper"><div class="grid-1"> after <div id="content" ...>)
+    wps_page_end  (add </div><!-- /o-wrapper --></div><!-- /grid-1--> before </div><!-- /#content -->)
 
 ***
 
