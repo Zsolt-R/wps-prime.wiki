@@ -13,8 +13,8 @@ Table of contents:
 ###Child theme teritory
 
 - Add/Remove theme fonts (google fonts) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Fonts-(add,-remove))
-- Remove deactivate parent styles - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
-- Remove deactivate parent scripts - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
+- Add/Remove deactivate styles - [link](https://github.com/Zsolt-R/wps-prime/wiki/Add-Remove-deactivate-styles)
+- Add/Remove deactivate scripts - [link](https://github.com/Zsolt-R/wps-prime/wiki/Add-Remove-deactivate-scripts)
 - Remove/Unhook template components - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-template-components-(unhook))
 - Child theme functions and file system demo - [link](https://github.com/Zsolt-R/wps-prime/wiki/Demo-child-theme-setup-functions.php)
 - **Useful snippets** to speed up development - [link](https://github.com/Zsolt-R/wps-prime/wiki/Useful-Snippets)
