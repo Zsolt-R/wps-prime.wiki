@@ -86,21 +86,14 @@ Filter: **wps_site_content_class**
 ### Primary Content
 
 Location*: 
-[wps-prime/index.php](https://github.com/Zsolt-R/wps-prime/blob/master/index.php)
-
-[wps-prime/page.php](https://github.com/Zsolt-R/wps-prime/blob/master/page.php)
-
-[wps-prime/single.php](https://github.com/Zsolt-R/wps-prime/blob/master/single.php)
-
-[wps-prime/archive.php](https://github.com/Zsolt-R/wps-prime/blob/master/archive.php)
-
-[wps-prime/search.php](https://github.com/Zsolt-R/wps-prime/blob/master/search.php)
-
-[wps-prime/404.php](https://github.com/Zsolt-R/wps-prime/blob/master/404.php)
-
-[wps-prime/templates/template-fullwidth.php](https://github.com/Zsolt-R/wps-prime/blob/master/templates/template-fullwidth.php)
-
-[wps-prime/templates/template-nosidebar.php](https://github.com/Zsolt-R/wps-prime/blob/master/templates/template-nosidebar.php)
+- [wps-prime/index.php](https://github.com/Zsolt-R/wps-prime/blob/master/index.php)
+- [wps-prime/page.php](https://github.com/Zsolt-R/wps-prime/blob/master/page.php)
+- [wps-prime/single.php](https://github.com/Zsolt-R/wps-prime/blob/master/single.php)
+- [wps-prime/archive.php](https://github.com/Zsolt-R/wps-prime/blob/master/archive.php)
+- [wps-prime/search.php](https://github.com/Zsolt-R/wps-prime/blob/master/search.php)
+- [wps-prime/404.php](https://github.com/Zsolt-R/wps-prime/blob/master/404.php)
+- [wps-prime/templates/template-fullwidth.php](https://github.com/Zsolt-R/wps-prime/blob/master/templates/template-fullwidth.php)
+- [wps-prime/templates/template-nosidebar.php](https://github.com/Zsolt-R/wps-prime/blob/master/templates/template-nosidebar.php)
 
 *on custom child themes this filter might pop up in other template files too, make a global folder search to identify all the locations where this filter is used.
 
