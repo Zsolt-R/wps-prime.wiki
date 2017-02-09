@@ -8,7 +8,7 @@ Table of contents:
 - Layout CSS filter functions - [link](https://github.com/Zsolt-R/wps-prime/wiki/Layout-CSS-Filter-functions)
 - Pluggable template components functions - [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-template-components-functions)
 - Pluggable CSS class markup functions (used on front end architecture) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-CSS-class-markup-functions-used-on-front-end-architecture)
-- Add/Remove theme fonts to option list (google fonts) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
+- Add/Remove theme fonts (google fonts) - [link](https://github.com/Zsolt-R/wps-prime/wiki/Fonts-(add,-remove))
 - Remove deactivate parent styles and scripts - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
 - Add template components using hooks - [link](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
 - Remove/Unhook template components - [link](https://github.com/Zsolt-R/wps-prime/wiki/Remove-template-components-(unhook))
