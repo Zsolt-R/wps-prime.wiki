@@ -7,15 +7,14 @@
 
 
 ###Typography
-[Fonts](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
+- [Fonts](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
 
 
 ###Pluggable Functions
--[Pluggable functions that build the template components](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-that-build-the-template-components)
--[Pluggable functions used to add CSS class markup on front-end architecture](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-used-to-add-CSS-class-markup-on-front-end-architecture)
+- [Pluggable functions that build the template components](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-that-build-the-template-components)
+- [Pluggable functions used to add CSS class markup on front-end architecture](https://github.com/Zsolt-R/wps-prime/wiki/Pluggable-functions-used-to-add-CSS-class-markup-on-front-end-architecture)
 
 
 ###Sripts and styles
-[Remove & deactivate styles](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
-
-[Remove & deactivate scripts](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
+- [Remove & deactivate styles](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
+- [Remove & deactivate scripts](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
