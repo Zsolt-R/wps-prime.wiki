@@ -19,5 +19,5 @@
 
 
 ###Sripts and styles
-- [Remove & deactivate styles](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
-- [Remove & deactivate scripts](https://github.com/Zsolt-R/wps-prime/wiki/Remove-deactivate-styles-and-scripts)
+- [Add Remove & deactivate styles](https://github.com/Zsolt-R/wps-prime/wiki/Add-Remove-Deactivate-styles)
+- [Add Remove & deactivate scripts](https://github.com/Zsolt-R/wps-prime/wiki/Add-Remove-deactivate-scripts)
