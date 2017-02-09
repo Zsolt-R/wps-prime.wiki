@@ -1,3 +1,6 @@
+### Home
+[WPS-Prime Wiki cover](https://github.com/Zsolt-R/wps-prime/wiki)
+
 ###Hooks and template components
 - [Hooks info](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
 - [Adding template components using hooks](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
