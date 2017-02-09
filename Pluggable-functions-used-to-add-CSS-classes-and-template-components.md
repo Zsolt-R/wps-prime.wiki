@@ -40,7 +40,7 @@ _these wrap the site main content and main sidebar_
 
 *** 
 
-### Pluggable function list
+### Pluggable (theme components) function list
 
 The wrapper functions that add html wrapper elements, [find it here](https://github.com/Zsolt-R/wps-prime/blob/master/inc/settings/wps-front-layout-setup.php)
 
@@ -101,32 +101,50 @@ Footer micro copy, [link](https://github.com/Zsolt-R/wps-prime/blob/master/templ
 
 ***
 
-###Pluggable CSS filter functions
+###Pluggable (CSS filter) function list
 _These functions add the classes needed to adjust the front end architecture_
 
 Add CSS class to site header `.site-header` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L15)
 
     wps_site_main_header();
 
-Add CSS class to site header left area `.col ._palm-8 ._lap-and-up-3` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L35) *values might change based on custom child themes
+Add CSS class to site header left area `.col ._palm-8 ._lap-and-up-3` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L35) 
+
+_values might change based on custom child themes_
 
     wps_header_layout_left();
 
 
-Add CSS class to site header right area `.col ._palm-4 ._lap-and-up-9` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L55) *values might change based on custom child themes
+Add CSS class to site header right area `.col ._palm-4 ._lap-and-up-9` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L55) 
+
+_values might change based on custom child themes_
 
     wps_header_layout_right();
 
-Add CSS class to site content area (id="content") `.site-content`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L148)
+Add CSS class to site main navigation (id="site-nav") `.site-nav`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
+
+    wps_theme_main_nav_class();
+
+
+Add CSS class to site main navigation (id="site-nav") `.site-nav`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L247)
+
+    wps_theme_main_nav_class();
+
+
+Add CSS class to site main mobile navigation (id="site-mobile-nav") `.site-nav-mobile`[link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L266)
    
-    wps_site_content_layout();
+    wps_theme_main_mobile_nav_class();
 
 
-Add CSS class to page main content area (id="primary") `.col ._lap-and-up-9 .content-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L79) *values might change based on custom child themes
+Add CSS class to page main content area (id="primary") `.col ._lap-and-up-9 .content-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L79) 
+
+_values might change based on custom child themes_
 
     wps_main_layout();
 
-Add CSS class to page sidebar area (id="secondary") `.col ._lap-and-up-3 .widget-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L123) *values might change based on custom child themes
+Add CSS class to page sidebar area (id="secondary") `.col ._lap-and-up-3 .widget-area` [link](https://github.com/Zsolt-R/wps-prime/blob/master/template-components/theme-front-setup/theme-front-layout-setup.php#L123) 
+
+_values might change based on custom child themes_
 
     wps_sidebar_layout();
 
