@@ -1,6 +1,9 @@
 **REMOVE PARENT SCRIPTS & STYLES**
 
+_you can place this directly into child theme's functions.php_
+
 **Disable & Remove google font call and typography style (set from the option panel)**
+
 
 Don't want to use the custom font functionality? This will disable  the google font call and the generated typography style. They will never render on the front end.
 ```php
