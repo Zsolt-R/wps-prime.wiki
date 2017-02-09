@@ -1,6 +1,10 @@
 ###Hooks and template components
-[Hooks information](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
-[Adding template components using hooks](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
+- [Hooks info](https://github.com/Zsolt-R/wps-prime/wiki/Hooks)
+- [Adding template components using hooks](https://github.com/Zsolt-R/wps-prime/wiki/Adding-template-components-using-hooks)
+
+###CSS filters and frontend CSS setup
+- [CSS filter functions info](https://github.com/Zsolt-R/wps-prime/wiki/Layout-CSS-Filter-functions)
+
 
 ###Typography
 [Fonts](https://github.com/Zsolt-R/wps-prime/wiki/Fonts)
