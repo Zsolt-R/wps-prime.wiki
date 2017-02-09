@@ -14,12 +14,3 @@ Don't want to use the custom font functionality? This will disable  the google f
      	wp_deregister_style('theme_main_font');	
     }    
 ```
-**Remove unused widget areas**
-```php
-    // Remove a widget area      
-    function remove_some_widgets(){
-        //  Unregister footer sidebars.
-        unregister_sidebar( 'sidebar-footer-4' );
-    }
-    add_action( 'widgets_init', 'remove_some_widgets', 11 );
-```
